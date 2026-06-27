@@ -1,0 +1,25 @@
+:root {
+  color: #000;
+  background: #fff;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono",
+    Menlo, monospace;
+  font-synthesis: none;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#app {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  font-size: 24px;
+  font-weight: 400;
+}
